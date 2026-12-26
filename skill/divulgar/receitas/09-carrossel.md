@@ -53,3 +53,5 @@ Vertical 4:5. No people, no text, no letters, no logos.
 
 ## Exemplo
 Rota da Galera (exemplo), "Caiu um Pix. É de quem?", 6 telas. O Pix vira uma moeda: ela cai no campo, enche o gol, rola até o celular com a tela real, falta em um banco e, no fim, está em todas as poltronas.
+
+Testada: 26/12/2026, dois carrosséis de um sistema para torcida, um em cada caminho, os dois aprovados.
