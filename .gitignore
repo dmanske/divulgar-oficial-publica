@@ -1,0 +1,6 @@
+.DS_Store
+.claude/
+# as fichas e ferramentas de quem usa ficam só no computador da pessoa
+skill/divulgar/fichas/*
+!skill/divulgar/fichas/_modelo.md
+!skill/divulgar/fichas/exemplo.md
