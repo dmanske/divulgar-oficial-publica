@@ -18,7 +18,9 @@ Nome como se fala, o que vende e um benefício real. Ver se a marca já tem mús
 8. Guardar letra, pedido e arquivo no acervo da marca.
 
 ## Quem gera
-Gerador de música. Ver o saldo e estimar antes. Conferir na hora se o plano libera uso em anúncio.
+Gerador de música. Ver o saldo e estimar antes. Conferir na hora se o plano libera uso em anúncio, para empresa e em rádio ou TV: costuma mudar de plano para plano.
+
+Pedir a voz desde o primeiro segundo, senão podem vir vários segundos só de música. Transcrever o resultado, porque palavra curta some. No coro, escrever o nome da marca inteiro, sem repetir a primeira sílaba.
 
 ## Pedido de imagem ou vídeo
 ```
@@ -39,3 +41,5 @@ Rota da Galera, pagode, 20 s (exemplo):
 Chega sexta-feira, quem é que vai embarcar?
 Rota da Galera, Rota da Galera, a galera toda num lugar
 Rota da Galera, Rota da Galera, sua caravana vai rodar"
+
+Testada em 26/12/2026: quatro jingles de 20 s, em pagode, canto de torcida, samba e sertanejo.

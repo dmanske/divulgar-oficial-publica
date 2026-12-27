@@ -55,7 +55,7 @@ Os números das receitas não mudam: "faz a receita 9" é sempre o carrossel.
 
 ⭐ servem para quase todo negócio.
 
-**Situação de hoje:** só a receita 9 passou por teste de verdade. As outras foram escritas e revisadas, e vão ganhar a marca de testada conforme o uso. Achou um problema? Abra uma *issue*.
+**Situação de hoje:** as receitas 9 (carrossel), 31 (ficha da marca) e 33 (jingle) passaram por teste de verdade. As outras foram escritas e revisadas, e vão ganhar a marca de testada conforme o uso. Achou um problema? Abra uma *issue*.
 
 ## O que ela não faz
 
